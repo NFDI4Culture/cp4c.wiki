@@ -10,3 +10,10 @@
 * Google CoLab, Jupyterhub, or a local Notebook?
 * TBC
 
+## Book sections
+
+* Cover - this will be pre-made by SW using a generative CSS, LOD design
+
+## Jupyter Notebooks needed
+
+## Questions
