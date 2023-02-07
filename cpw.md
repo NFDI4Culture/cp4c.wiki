@@ -19,14 +19,21 @@
 * Catalogue: Notebook - Idea: Make a painting catalogue from WikiData. There appear to be enough painting collections on Wikidata for us to allow the participants enough freedom to make a selection on their own - using a few sets of perameters that will be set in adavance. Using examples of the Bavarian painting collections would be good but not necessary. This is in part because we're already working with the CbDD Bavarian collection. Also bcause they have a special designation on Wikdata that they have submitted.
 * Show a queries: Map, or 3D model, or Neo4js?
 * Publishing: Making Zenodo DOI record, Wikidata entry, WikiCommons 
+* Some pre-made samples.
 
 See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century) | [All painting collections](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection) | [Bavarian State Painting Collections ID](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Bavarian_State_Painting_Collections_ID)
 
 ## Jupyter Notebooks needed (possibly) - Questions
 
 * Painting catalogue: Can we have a Notebook that collect a series of paintings from a collection, say 9 paintings in one notebooks. As an example starting with the the [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). We'd want participants to change the perameters around which images to be included, and what fields to display. We need to retreive image, title, artists, links to wikidata, etc., as minimum.
-* A Querie: Map, Neo4j? We need to show some sort of query where data is collated and visualised, a geo map. Or nicer a Neo4JS entity relations diagram - say of data from painting collections. 
-* A 3D model from Kompakt
-* Bibliographic info from Wikidata or Zenodo or Thoth
+* A Query: Geo Map, or Neo4j? We need to show some sort of query where data is collated and visualised, a geo map. Or nicer a Neo4JS entity relations diagram - https://neo4j.com/labs/neosemantics/how-to-guide/#_graph_configsay of data from painting collections. 
+* A 3D model from Kompakt - A sample painting could be mapped onto and object and annotated, then displayed.
+* Bibliographic info from Wikidata or Zenodo or Thoth for the publication. The idea is that this would be a task for one team or the oragnisers log some basic info as an example.
 
 ## Other questions
+
+* Citations
+* Footnotes
+* Picture captions
+* Figure list
+* From TOC display
