@@ -27,6 +27,6 @@ See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_
 * Painting catalogue
 * A Querie: Map, Neo4js
 * A 3D model from Kompakt
-* Bibliographic info from Wikidata or Zenodo
+* Bibliographic info from Wikidata or Zenodo or Thoth
 
 ## Questions
