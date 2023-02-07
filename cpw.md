@@ -25,7 +25,7 @@ See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_
 ## Jupyter Notebooks needed (possibly) - Questions
 
 * Painting catalogue: Can we have a Notebook that collect a series of paintings from a collection, say 9 paintings in one notebooks. As an example starting with the the [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). We'd want participants to change the perameters around which images to be included, and what fields to display. We need to retreive image, title, artists, links to wikidata, etc., as minimum.
-* A Querie: Map, Neo4js? We need to show some sort of query where data is collated and visualised, a geo map. Or nicer a Neo4JS entity relations diagram - say of data from painting collections. 
+* A Querie: Map, Neo4j? We need to show some sort of query where data is collated and visualised, a geo map. Or nicer a Neo4JS entity relations diagram - say of data from painting collections. 
 * A 3D model from Kompakt
 * Bibliographic info from Wikidata or Zenodo or Thoth
 
