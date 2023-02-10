@@ -41,6 +41,11 @@ A sample painting could be mapped onto and object and annotated, then displayed.
 
 From Wikidata or Zenodo or Thoth for the publication. The idea is that this would be a task for one team or the oragnisers log some basic info as an example.
 
+### Exhibition Catalogue Essay
+
+* Essay made from Wikipedia page content?
+* Plus written blocks
+
 ## Other questions
 
 * Citations
