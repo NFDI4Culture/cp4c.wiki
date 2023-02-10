@@ -48,3 +48,25 @@ From Wikidata or Zenodo or Thoth for the publication. The idea is that this woul
 * Picture captions
 * Figure list
 * From TOC display
+
+# Workshop - Workplan
+
+## Kompakkt Work Plan
+
+Include a Kompakkt 3D model with LOD in a Jupyter Notebooks demo publication and workshop.
+
+In advance of the workshop:
+
+1. Make models or access library models - simple model - add 5 examples
+2. Upload models to Kompakkt
+3. Annotate in Kompakkt
+4. Enter model into Wikibase
+5. Render model and info in Notebook viewer using LOD API from wikibase - in MyBinder
+6. Render model to multi-format in Quarto
+
+For the workshop:
+
+1. Show how accessing a new Wikibase source and Kompakkt annotation
+2. Change model being used
+3. Change perameters of fields being retrieved
+4. Re-render Notebook, MyBider and Quarto
