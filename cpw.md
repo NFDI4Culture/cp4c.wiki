@@ -57,16 +57,16 @@ Include a Kompakkt 3D model with LOD in a Jupyter Notebooks demo publication and
 
 In advance of the workshop:
 
-1. Make models or access library models - simple model - add 5 examples
+1. Make models or access library models - simple models - add 5 examples
 2. Upload models to Kompakkt
 3. Annotate in Kompakkt
 4. Enter model into Wikibase
-5. Render model and info in Notebook viewer using LOD API from wikibase - in MyBinder
+5. Render model and info in Notebook viewer using LOD API from Wikibase - in MyBinder
 6. Render model to multi-format in Quarto
 
 For the workshop:
 
 1. Show how accessing a new Wikibase source and Kompakkt annotation
 2. Change model being used
-3. Change perameters of fields being retrieved
-4. Re-render Notebook, MyBider and Quarto
+3. Change parameters of fields being retrieved
+4. Re-render Notebook, MyBinder and Quarto
