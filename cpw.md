@@ -46,6 +46,10 @@ From Wikidata or Zenodo or Thoth for the publication. The idea is that this woul
 * Essay made from Wikipedia page content?
 * Plus written blocks
 
+### TIB AV Portal Video
+
+* Include TIB AV Portal videos
+
 ## Other questions
 
 * Citations
@@ -75,3 +79,8 @@ For the workshop:
 2. Change model being used
 3. Change parameters of fields being retrieved
 4. Re-render Notebook, MyBinder and Quarto
+
+### Kompakkt 3D model
+
+
+
