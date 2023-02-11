@@ -84,7 +84,7 @@ For the workshop:
 
 Collect and use simple Creative Commons models: Cylinder, Doric, Ionic, Corinthian, Baroque. No mapping of textures.
 
-* [Cylinder](http://www.sweethome3d.com/searchModels.jsp?model=cylinder) | [Wikipedia](https://en.wikipedia.org/wiki/Cylinder)
+* [Cylinder](http://www.sweethome3d.com/searchModels.jsp?model=cylinder) | [Wikipedia](https://en.wikipedia.org/wiki/Cylinder) | [Example](http://www.sweethome3d.com/searchModels.jsp?model=cylinder&x=0&y=0)
 * 
 
 
