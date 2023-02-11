@@ -82,5 +82,10 @@ For the workshop:
 
 ### Kompakkt 3D model
 
+Collect and use simple Creative Commons models: Cylinder, Doric, Ionic, Corinthian, Baroque. No mapping of textures.
+
+* [Cylinder](http://www.sweethome3d.com/searchModels.jsp?model=cylinder) | [Wikipedia](https://en.wikipedia.org/wiki/Cylinder)
+* 
+
 
 
