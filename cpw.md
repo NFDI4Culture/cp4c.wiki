@@ -87,5 +87,9 @@ Collect and use simple Creative Commons models: Cylinder, Doric, Ionic, Corinthi
 * [Cylinder](http://www.sweethome3d.com/searchModels.jsp?model=cylinder) | [Wikipedia](https://en.wikipedia.org/wiki/Cylinder) | [Example](http://www.sweethome3d.com/searchModels.jsp?model=cylinder&x=0&y=0)
 * [Doric column](https://free3d.com/3d-model/-doric-column--353773.html) sample model
 
+Alternative sample is on Wikidata
+
+* Stanford Bunny - https://www.wikidata.org/wiki/Q838374 
+
 
 
