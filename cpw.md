@@ -33,9 +33,20 @@ Can we have a Notebook that collect a series of paintings from a collection, say
 
 We need to show some sort of query where data is collated and visualised, a geo map, or nicer a Neo4JS entity relations diagram - https://neo4j.com/labs/neosemantics/how-to-guide/#_graph_configsay of data from painting collections. The data we will map is a the painting collection: [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). The notebook is meant to be a example for a workshop and we would show participants how the perameters can be changed about what fiedls to map etc. If anyone has an example Jupyter Notebook that could be used as a template. Then even better.
 
-### A 3D model from Kompakt 
+### A 3D model from Kompakkt 
 
-A sample painting could be mapped onto and object and annotated, then displayed.
+Use a sample of 3D models on Kompakkt, from low-res to high-res, to access 3D models and data.
+
+Collect and use simple Creative Commons models: Cylinder, Doric, Ionic, Corinthian, Baroque. No mapping of textures.
+
+* [Cylinder](http://www.sweethome3d.com/searchModels.jsp?model=cylinder) | [Wikipedia](https://en.wikipedia.org/wiki/Cylinder) | [Example](http://www.sweethome3d.com/searchModels.jsp?model=cylinder&x=0&y=0)
+* [Doric column](https://free3d.com/3d-model/-doric-column--353773.html) sample model
+
+Note: There are some issues to get over with using Kompakkt at present. I will have to see if the models can be accessed through its Wikibase view. Currently only the viewer seems accessible and not the model files. See Ticket. 12 Feb 2023 SW.
+
+Alternative sample is on Wikidata
+
+* Stanford Bunny - https://www.wikidata.org/wiki/Q838374 - Use the following as it has an .stl model which Wikidata can also display in the browser and there are many of these models on Wikidata.
 
 ### Bibliographic info 
 
@@ -82,14 +93,7 @@ For the workshop:
 
 ### Kompakkt 3D model
 
-Collect and use simple Creative Commons models: Cylinder, Doric, Ionic, Corinthian, Baroque. No mapping of textures.
 
-* [Cylinder](http://www.sweethome3d.com/searchModels.jsp?model=cylinder) | [Wikipedia](https://en.wikipedia.org/wiki/Cylinder) | [Example](http://www.sweethome3d.com/searchModels.jsp?model=cylinder&x=0&y=0)
-* [Doric column](https://free3d.com/3d-model/-doric-column--353773.html) sample model
-
-Alternative sample is on Wikidata
-
-* Stanford Bunny - https://www.wikidata.org/wiki/Q838374 
 
 
 
