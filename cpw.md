@@ -23,9 +23,11 @@
 
 See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century) | [All painting collections](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection) | [Bavarian State Painting Collections ID](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Bavarian_State_Painting_Collections_ID)
 
-## Jupyter Notebooks needed (possibly) - Questions
+## Jupyter Notebooks needed 
 
 ### Painting catalogue
+
+**Workshop editable demo 2 of 3.**
 
 The Query example in [issue 16](https://github.com/NFDI4Culture/cp4c/issues/16) shows how the paintings can be sorted from a collection.
 
@@ -39,6 +41,8 @@ The desired workflow for the workshop and Notebook would be like so:
 Can we have a Notebook that collect a series of paintings from a collection, say 9 paintings in one notebooks. As an example starting with the the [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). We'd want participants to change the perameters around which images to be included, and what fields to display. We need to retreive image, title, artists, links to wikidata, etc., as minimum.
 
 ### A Query: Geo Map, or Neo4j? 
+
+**Workshop editable demo 1 or 3. **
 
 Focus on using Wikidata's Graph builder https://angryloki.github.io/wikidata-graph-builder/ (d3.js)
 
@@ -75,16 +79,25 @@ Note: There are some issues to get over with using Kompakkt at present. I will h
 
 ### Bibliographic info 
 
-From Wikidata or Zenodo or Thoth for the publication. The idea is that this would be a task for one team or the oragnisers log some basic info as an example.
+**This will be 3 of 3 Notebooks for participanst to edit.**
 
-### Exhibition Catalogue Essay
+Use a Thoth record to  generate a colophon in a Notebook. SW will make a Thoth entry and Zenodo entry ASAP [issue 17](https://github.com/NFDI4Culture/cp4c/issues/17)
 
-* Essay made from Wikipedia page content?
-* Plus written blocks
+Notes: From Wikidata or Zenodo or Thoth for the publication. The idea is that this would be a task for one team or the oragnisers log some basic info as an example.
 
 ### TIB AV Portal Video
 
+**Not to be edited by workshop participants.** This will be demoed to show that video can be embedded. 
+
 * Include TIB AV Portal videos
+
+## Other non notebook pages
+
+### Exhibition Catalogue Essay
+
+**Not to be edited by workshop participants.** This will only be demoed to participants as an example of working separately on different docs.
+
+* Essay made in Fidus Writer and exported as HTML page
 
 ## Other questions
 
