@@ -23,9 +23,31 @@
 
 See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century) | [All painting collections](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection) | [Bavarian State Painting Collections ID](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Bavarian_State_Painting_Collections_ID)
 
-## Workshop workflow idea for particpants editing Notebooks, demoing, and final rendering
+## Workshop workflow idea for participants editing Notebooks, demoing, and final rendering
 
-Note
+* Run the workshop with 3 editing activities for participants - A. Query/visualisation, B. painting catalogue, C. Thoth bibliographic data.
+* The activity model is that participants only edit Notebooks (not saving) and small interaction with Wikidata and Thoth. Workshop organisers 
+* Divide the workshop into 3 Breakout Rooms - I would need a support person per room - SW could do one. The support persons would need to run a MyBinder Notebook, edit existing Notebooks, show Wikidata visual query, have participants paste any code into a hedgedoc, make a commit to the main book.
+* Participants would edit 3 Notebooks using MyBinder and not save edits, just preview.
+* The workshop participants would be divided into 3 groups, and each group would complete each of the three tasks with a whole group review of tasks after each task.
+* Participants would only do the following: use wikidata visual query builder, run MyBinder, run and edit a notebook (no saving), paste code into Hedgedoc, edit a Thoth API call.
+* Workshop organisers would do any: Quarto rendering, Git commits, demo other Notebooks - 3D, Video, show Fidus Writer edit coming over to quarto.
+* Schedule: 120 mins
+  * Intros: 10 minutes
+  * Activity A. Query/visualisation 
+    * Task: 15 mins
+    * Whole group review: 10 mins
+  * Activity B. Painting catalogue
+    * Task: 15 mins
+    * Whole group review: 10 mins
+  * Bio break: 10 mins
+  * Activity C. Thoth bibiographic
+    * Task: 15 mins
+    * Whole group review: 10 mins
+  * Demo - Video, 3D, Essay: 10 mins 
+  * Conclusion:15 mins  
+
+
 
 ## Jupyter Notebooks needed 
 
