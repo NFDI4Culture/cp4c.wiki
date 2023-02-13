@@ -27,6 +27,15 @@ See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_
 
 ### Painting catalogue
 
+The Query example in [issue 16](https://github.com/NFDI4Culture/cp4c/issues/16) shows how the paintings can be sorted from a collection.
+
+The desired workflow for the workshop and Notebook would be like so:
+
+1. Participants use the visual Wikidata query builder to make the selection, and see preview
+2. The the user copy pastes over the Sparql query over to a Notebook
+3. The user runs the notebook in MyBinder to preview the query
+4. The Breakout Room workshop coordinator then gets any example queries from participants via a Hedgedoc and pastes them into their Notebook which will then be made as a commit to the main Notebook if the maintainer accepts it.
+
 Can we have a Notebook that collect a series of paintings from a collection, say 9 paintings in one notebooks. As an example starting with the the [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). We'd want participants to change the perameters around which images to be included, and what fields to display. We need to retreive image, title, artists, links to wikidata, etc., as minimum.
 
 ### A Query: Geo Map, or Neo4j? 
