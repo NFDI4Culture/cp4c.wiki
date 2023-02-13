@@ -50,7 +50,19 @@ Workflow idea here - Issue: https://github.com/NFDI4Culture/cp4c/issues/16
 
 We need to show some sort of query where data is collated and visualised, a geo map, or nicer a Neo4JS entity relations diagram - https://neo4j.com/labs/neosemantics/how-to-guide/#_graph_configsay of data from painting collections. The data we will map is a the painting collection: [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). The notebook is meant to be a example for a workshop and we would show participants how the perameters can be changed about what fiedls to map etc. If anyone has an example Jupyter Notebook that could be used as a template. Then even better.
 
-### A 3D model from Kompakkt 
+### A 3D model from Kompakkt or alternative
+
+**This is a Notebook we will show at the workshop, but not have the participants edit.**
+
+I would like to use TIB's Wikibase source but this has some issues, so we can use the below.
+
+This sample is on Wikidata is an example of what we should use as it has models attached as .stl and these model types already render in Wikidata on the web.
+
+* Stanford Bunny - https://www.wikidata.org/wiki/Q838374 - Use the following as it has an .stl model which Wikidata can also display in the browser and there are many of these models on Wikidata.
+
+#### Notes: Kompakkt models and wikibase 
+
+At the moment we wont use Kompakkt unless some features are enabled. See test models uploaded - https://kompakkt.wbworkshop.tibwiki.io/explore and data https://wikibase.wbworkshop.tibwiki.io/wiki/
 
 Use a sample of 3D models on Kompakkt, from low-res to high-res, to access 3D models and data.
 
@@ -60,10 +72,6 @@ Collect and use simple Creative Commons models: Cylinder, Doric, Ionic, Corinthi
 * [Doric column](https://free3d.com/3d-model/-doric-column--353773.html) sample model
 
 Note: There are some issues to get over with using Kompakkt at present. I will have to see if the models can be accessed through its Wikibase view. Currently only the viewer seems accessible and not the model files. See Ticket. 12 Feb 2023 SW.
-
-Alternative sample is on Wikidata
-
-* Stanford Bunny - https://www.wikidata.org/wiki/Q838374 - Use the following as it has an .stl model which Wikidata can also display in the browser and there are many of these models on Wikidata.
 
 ### Bibliographic info 
 
