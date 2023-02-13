@@ -27,6 +27,10 @@ See: [17C Bavarian painting](https://www.wikidata.org/wiki/Wikidata:WikiProject_
 
 **THREE NOTEBOOKS TO BE EDITED BY WORKSHOP PARTICIPANTS**
 
+* There will only be three Notebooks for workshop participants to edit. The other notebooks will be for demo purposes only.
+* Notebooks A. and B. - A workflow is needed where the workshop participants can first build their query in Wikidata's visual query builder, then copy paste the Sparql over to the Notebook, if possible. My understanding is that we can have a premade Sparql code that the user can then edit as visual editing.
+* Can we have it that the participants and run a repo in MyBinder or Google Colab to edit Notebooks. They do not need to be able to save them as we only want them to be able to run them. Any parts that need to be saved will be pasted into a share Hedgedoc.
+
 ### A. A Visualisation Query: Graph, Geo Map, or Neo4j? 
 
 **Workshop editable demo 1 or 3.**
