@@ -31,6 +31,14 @@ Can we have a Notebook that collect a series of paintings from a collection, say
 
 ### A Query: Geo Map, or Neo4j? 
 
+Focus on using Wikidata's Graph builder https://angryloki.github.io/wikidata-graph-builder/ (d3.js)
+
+Question is - can we use the Graph builder in a Notebook.
+
+Workflow idea here - Issue: https://github.com/NFDI4Culture/cp4c/issues/16
+
+#### Notes
+
 We need to show some sort of query where data is collated and visualised, a geo map, or nicer a Neo4JS entity relations diagram - https://neo4j.com/labs/neosemantics/how-to-guide/#_graph_configsay of data from painting collections. The data we will map is a the painting collection: [Bavarian 17C collection](https://www.wikidata.org/wiki/Wikidata:WikiProject_sum_of_all_paintings/Collection/Bavarian_State_Painting_Collections/17th_Century). The notebook is meant to be a example for a workshop and we would show participants how the perameters can be changed about what fiedls to map etc. If anyone has an example Jupyter Notebook that could be used as a template. Then even better.
 
 ### A 3D model from Kompakkt 
